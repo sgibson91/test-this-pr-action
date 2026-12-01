@@ -1,5 +1,5 @@
 # Use a Python 3.9 slim image
-FROM python:3.16.0a1-slim
+FROM python:3.16.0a2-slim
 
 # Create and set the 'app' working directory
 RUN mkdir /app
